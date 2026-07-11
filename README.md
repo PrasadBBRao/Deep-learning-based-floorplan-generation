@@ -9,7 +9,7 @@ Deep Learning Based Floorplan Generation is an AI-powered web application that a
 # 🏗️ System Architecture
 
 <p align="center">
-  <img src="images/System Architecture.png" width="900">
+  <img src="images/System_Architecture.png" alt="System Architecture" width="900"/>
 </p>
 
 ---
@@ -18,11 +18,11 @@ Deep Learning Based Floorplan Generation is an AI-powered web application that a
 
 | Login Page | Dashboard |
 |------------|-----------|
-| ![Login](images/Login.png) | ![Dashboard](images/Dashboard.png) |
+| ![Login Page](images/Login.png) | ![Dashboard](images/Dashboard.png) |
 
 | Generated Floorplan 1 | Generated Floorplan 2 |
-|------------------------|------------------------|
-| ![Output1](images/Generated Floorplan (1).png) | ![Output2](images/Generated Floorplan (2).png) |
+|-----------------------|-----------------------|
+| ![Generated Floorplan 1](images/Generated_Floorplan(1).png) | ![Generated Floorplan 2](images/Generated_Floorplan(2).png) |
 
 ---
 
