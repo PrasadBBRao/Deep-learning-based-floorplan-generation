@@ -168,8 +168,24 @@ npm run dev
 - Cloud Deployment
 
 ---
+# 👨‍💻 Author
+
+**Prasad Rao B B**
+
+B.E. Information Science & Engineering
+
+Canara Engineering College
+
+GitHub:
+
+https://github.com/PrasadBBRao
+
+---
 
 
 ## 📜 License
 
 This project is developed for academic and educational purposes as part of the Bachelor of Engineering (Information Science & Engineering) Final Year Project.
+
+
+## ⭐ If you like this project, don't forget to Star the repository.
