@@ -4,9 +4,7 @@
 
 Deep Learning Based Floorplan Generation is an AI-powered web application that automatically generates realistic 2D architectural floor plans using an enhanced Generative Adversarial Network (GAN) inspired by HouseGAN++. The system learns architectural design patterns from large-scale floorplan datasets and generates functional floor plans through an interactive web interface.
 
----
-
-# 🏗️ System Architecture
+## 🏗️ System Architecture
 
 <p align="center">
   <img src="images/System_Architecture.png" alt="System Architecture" width="900"/>
@@ -14,17 +12,27 @@ Deep Learning Based Floorplan Generation is an AI-powered web application that a
 
 ---
 
-# 📸 Project Screenshots
+## 📸 User Interface
 
 | Login Page | Dashboard |
 |------------|-----------|
-| ![Login Page](images/Login.png) | ![Dashboard](images/Dashboard.png) |
-
-| Generated Floorplan 1 | Generated Floorplan 2 |
-|-----------------------|-----------------------|
-| ![Generated Floorplan 1](images/Generated_Floorplan(1).png) | ![Generated Floorplan 2](images/Generated_Floorplan(2).png) |
+| <img src="images/Login.png" width="450"/> | <img src="images/Dashboard.png" width="450"/> |
 
 ---
+
+## 🏠 Generated Floorplan - 1
+
+<p align="center">
+  <img src="images/Generated_Floorplan(1).png" alt="Generated Floorplan 1" width="900"/>
+</p>
+
+---
+
+## 🏠 Generated Floorplan - 2
+
+<p align="center">
+  <img src="images/Generated_Floorplan(2).png" alt="Generated Floorplan 2" width="900"/>
+</p>
 
 ## ✨ Features
 
