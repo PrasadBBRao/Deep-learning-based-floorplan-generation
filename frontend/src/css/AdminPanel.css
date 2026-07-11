@@ -1,0 +1,31 @@
+.admin-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.chat-item {
+  border-bottom: 1px solid var(--color-border);
+  padding: 16px;
+  margin-bottom: 16px;
+  background: var(--color-surface);
+  border-radius: 8px;
+  border: 1px solid var(--color-border);
+}
+
+.chat-item .response {
+  color: var(--color-text-muted);
+  margin-top: 8px;
+}
+
+.chat-item img {
+  max-width: 100%;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  margin-top: 12px;
+}
+
+.chat-item table {
+  margin-top: 12px;
+  font-size: 14px;
+}

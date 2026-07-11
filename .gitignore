@@ -1,0 +1,73 @@
+# Repository-wide ignore rules for Python, Node.js, datasets, models, and generated artifacts.
+
+# Python bytecode and cache files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Node.js dependencies and frontend build output
+node_modules/
+dist/
+dist-ssr/
+*.tsbuildinfo
+
+# Dataset and generated data folders
+# Ignore the project dataset folder because it contains many generated floorplan files and CSVs.
+FINAL_2D_SIMPLE/dataset/
+# Ignore backend-generated test images and outputs.
+backend/test_output/
+# Ignore the local SQLite database artifact created by the backend.
+backend/floorplan.db
+
+# Large and temporary artifacts
+*.sqlite
+*.sqlite3
+*.db
+*.pkl
+*.joblib
+*.npy
+*.npz
+*.bin
+*.zip
+*.tar
+*.tar.gz
+*.gz
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*.orig
+
+# Deep learning model files
+*.h5
+*.keras
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.pb
+
+# Logs
+*.log
+logs/
+
+# Editor and OS-specific files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini

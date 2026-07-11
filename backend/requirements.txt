@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic>=2.0.0
+python-multipart
+python-jose[cryptography]
+opencv-python
+numpy
+pillow
+pandas
+matplotlib

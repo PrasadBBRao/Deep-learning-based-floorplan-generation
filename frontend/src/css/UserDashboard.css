@@ -1,0 +1,4 @@
+.dashboard-container { max-width: 900px; }
+.mode-buttons { margin-bottom: 12px; }
+textarea { width: 100%; min-height: 100px; }
+.result-box { padding: 12px; border-radius: var(--radius-md); }

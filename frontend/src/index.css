@@ -1,0 +1,10 @@
+/* Reset and layout scaffolding that complements theme.css */
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { min-width: 320px; min-height: 100vh; }
+
+/* Utility spacing to complement theme */
+.mt-16 { margin-top: 16px; }
+.mt-24 { margin-top: 24px; }
+.mb-16 { margin-bottom: 16px; }
+.mb-24 { margin-bottom: 24px; }
